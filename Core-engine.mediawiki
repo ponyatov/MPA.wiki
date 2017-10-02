@@ -1,7 +1,8 @@
 Our system will use
-* Queue as data transfer method (comparing for [[Forth]] stack and lot of VMs like JVM)
+* Queue as data transfer method (comparing for [[Forth]] stack and lot of VMs like JVM, but: stack must be used in any case in methods code)
+* Live object system
 * Each object will use isolated address space and separate [[context]]
-* System is builded from micro servers interacts via [[message]] sending.
+* System is built from micro servers interacts via [[message]] sending.
 
 [[Virtual Machine]]
 
