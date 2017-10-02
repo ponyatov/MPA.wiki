@@ -1,0 +1,5 @@
+stack is data container structure, able to transfer data with LIFO priority: last in first out
+* [[push]]
+* [[pop]]
+
+stack is widely used as storage for computations and function calls in most programming languages
