@@ -1,0 +1,5 @@
+Our system will use
+* Queue as data transfer method (comparing for [[Forth]] stack and lot of VMs like JVM)
+* Each object will use isolated address space and separate [[context]]
+
+[[System queue]]
