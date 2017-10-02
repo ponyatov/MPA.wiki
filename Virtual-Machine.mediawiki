@@ -1,0 +1,13 @@
+class VM
+
+== internal data structures ==
+
+== initialization ==
+
+== supported bytecode ==
+
+VM supports extra elements to bytecode, using Python runtime as backend:
+
+== compiler ==
+
+VM includes tiny compiler (much close to assembler) for loading programs in text source form
