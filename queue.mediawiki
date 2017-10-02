@@ -2,4 +2,4 @@ queue is data container structure, able to transfer data with FIFO priority: fir
 * [[push]]
 * [[pop]]
 <br>
-In reference VM implementation we'll use [https://docs.python.org/2/library/queue.html Queue] module provides thread-safe queues required for our parallel processing system
+In reference VM implementation we'll use [https://docs.python.org/2/library/queue.html Queue] module provides thread-safe queues required for our [[parallel processing]] system
