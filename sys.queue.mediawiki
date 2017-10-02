@@ -1,0 +1,3 @@
+[[sys.queue]] is main message passing structure in system
+
+all incoming messages will be [[push]]ed in sys.queue to be processed by [[sys.dispatch]]
