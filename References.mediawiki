@@ -12,3 +12,6 @@ Instantiations, Inc.
 [https://github.com/happi/theBeamBook 
 A description of the Erlang Runtime System ERTS and the virtual Machine BEAM.]
 Erik Stenman aka Happi
+
+[http://matt.might.net/articles/by-example-continuation-passing-style/ 
+Continuation-passing style in JavaScript]
