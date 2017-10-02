@@ -1,0 +1,14 @@
+[https://marianopeck.wordpress.com/2011/05/21/introduction-to-smalltalk-bytecodes/ 
+Introduction to Smalltalk bytecodes
+]
+Mariano Martinez Peck
+
+[http://www.instantiations.com/PDFs/papers/avmarch.pdf 
+'''A Smalltalk Virtual Machine Architectural Model''']
+Allen Wirfs-Brock
+Pat Caudill
+Instantiations, Inc.
+
+[https://github.com/happi/theBeamBook 
+A description of the Erlang Runtime System ERTS and the virtual Machine BEAM.]
+Erik Stenman aka Happi
