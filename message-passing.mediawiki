@@ -1,0 +1,1 @@
+[[message passing]] is the topmost data model in alliance with [[data flow]] paradigm
