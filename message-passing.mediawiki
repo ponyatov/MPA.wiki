@@ -1,1 +1,3 @@
 [[message passing]] is the topmost data model in alliance with [[data flow]] paradigm
+
+so basing on message passing we can achieve our goal to build radically scalable system and programming language to build applications runs on clusters, clouds, and modern multicore computers.
