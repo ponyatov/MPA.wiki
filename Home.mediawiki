@@ -8,3 +8,5 @@ Cluster-friendly virtual machine based on async message passing
 github: [https://github.com/ponyatov/MPA]
 
 == [[Core engine]] ==
+
+== [[References]] ==
