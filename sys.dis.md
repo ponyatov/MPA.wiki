@@ -1,0 +1,1 @@
+dis is dispatcher: it watch on some data transfer structure ([[queue]], but can be [[stack]]), do [[lookup]] in method [[reg]]istry and run found method
