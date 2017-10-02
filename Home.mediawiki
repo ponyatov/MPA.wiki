@@ -5,6 +5,6 @@ Cluster-friendly virtual machine based on async message passing
 
 (c) Dmitry Ponyatov <[mailto:dponyatov@gmail.com]> , GNU LesserGPL
 
-github: [https://github.com/ponyatov/MPA
+github: [https://github.com/ponyatov/MPA]
 
 == [[Core engine]] ==
