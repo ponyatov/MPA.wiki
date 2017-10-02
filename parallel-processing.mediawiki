@@ -1,0 +1,12 @@
+[[message passing]] is the topmost data model in alliance with [[data flow]] paradigm
+
+so basing on [[message passing]] we can achieve our goal to build radically scalable system and programming language to build applications runs on clusters, clouds, and modern multicore computers.
+
+== Importance of parallel processing ==
+* modern computers use multicore CPUs, 
+* some of them use multiple CPUs per one computer, and 
+* everything goes to appearing of multi-board SOHO computers with backplane in few years (blade servers and [https://en.wikipedia.org/wiki/Advanced_Telecommunications_Computing_Architecture ATCA] is widely used)
+* modern gigabyte network interfaces allow building [[beowulf cluster]]s with cheap hardware
+* there are lot of computation tasks require lot of RAM unable to install on single cheap SOHO mainboard (and HDD/SSD paging is too slow)
+* optimization require huge amount of computations, and in most cases can be linear scaled
+* lot of applications (online services as example) require hot ''high performance'', but '''high availability''' platforms
